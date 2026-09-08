@@ -5,10 +5,6 @@ charts, graphs, and tables available from the site navigation. It is intended
 to help readers choose the right page, understand what each result means, and
 avoid drawing conclusions that the underlying data cannot support.
 
-For implementation and infrastructure details, see
-[Architecture](Architecture.md). For the virtual assistant, see
-[Eri Virtual Assistant](Eri-Virtual-Assistant.md).
-
 ## Before interpreting the charts
 
 HoloChatStats measures **observed public chat activity**. Unless a page says
